@@ -1,0 +1,31 @@
+datasets tried: 
+1. ASL KAGGLE DATASET ~ 1GB - Not working properly, dataset model contains good data, but prediction fails.
+2. Self-trained ASL dataset - Not working properly because of too much disturbance
+3. DatasetSMALL, hagrid dataset, ISL HANDGESTURE - Contain irrevelant data not useful for project
+
+test 2: 
+11 Feb 2026
+
+-stone paper scissors test1: working conditionally. added around 1000 images per class of rock, paper and scissors. 
+-adding more hands and different positions for each class.
+-changing shades of light and hands to improve predictions.
+
+
+14 Feb 2026
+-hand gestures for stone paper scissors working with almost 80 accuracy.
+
+     nothing       0.98      0.41      0.58       256
+       paper       0.72      0.73      0.73      1159
+        rock       0.65      0.53      0.58      1076
+     scissors       0.67      0.97      0.79       774
+
+    accuracy                           0.69      3265
+   macro avg       0.76      0.66      0.67      3265
+weighted avg       0.71      0.69      0.68      3265
+
+
+-used different hand colours to improve dataset ~2000 of lighter shades and ~2000 darker
+
+-not successful
+
+-tried to use transfer learning to import model and fine tuned with self made dataset
