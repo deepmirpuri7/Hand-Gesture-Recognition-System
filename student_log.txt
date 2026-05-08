@@ -29,3 +29,8 @@ weighted avg       0.71      0.69      0.68      3265
 -not successful
 
 -tried to use transfer learning to import model and fine tuned with self made dataset
+
+-successfully created a self trained model using self made dataset with ~85% accuracy
+
+-added a gesture recognition layer using mediapipe's built-in finger recognition system
+
